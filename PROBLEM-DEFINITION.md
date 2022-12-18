@@ -27,8 +27,12 @@
 
 
 
-**Problem Definition Of The Objective .**
-**DESIGN YOUR AUTO BOT for the cleaning the white/black board. It includes auto and semi auto system and other operation for cleaning purposes. That is user friendly and portable to the board.For designer the auto bot has to be designned and should placed over the board and also that must run over the electricity.For the cleanig the board material must be preferable to board and cleaner made of the flur/felt.The machine includes the water or liquid spray sysytem in its machine .if the board is of smooth nascent the there will be only dry cleaning sysytem operation authorised to the machine.**
+Problem Definition Of The Objective
+***
+.
+
+
+DESIGN YOUR AUTO BOT for the cleaning the white/black board. It includes auto and semi auto system and other operation for cleaning purposes. That is user friendly and portable to the board.For designer the auto bot has to be designned and should placed over the board and also that must run over the electricity.For the cleanig the board material must be preferable to board and cleaner made of the flur/felt.The machine includes the water or liquid spray sysytem in its machine .if the board is of smooth nascent the there will be only dry cleaning sysytem operation authorised to the machine.
 
 
 
