@@ -24,7 +24,7 @@ WORKING OF AUTOMATIC BLACKBOARD ERASER In the working of automatic blackboard Er
 
 8.DETECTING OBJECTS
 
-"C:\Users\Lenovo\OneDrive\Documents\PL....docx"
+![]("C:\Users\Lenovo\OneDrive\Documents\PL....docx")
 
 
 
