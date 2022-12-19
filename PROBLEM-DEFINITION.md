@@ -17,9 +17,7 @@
 11 | what way should the machine clean the board? | scroll /swipe over the board. | FUNCTION
 12 | what type of liquid is required to clean the board? | water/expo white board cleaner. | OBJECTIVE
 
-
-
-Problem Definition OF The Objective
+PROBLEM DEFINITION OF THE OBJECCTIVES
 
 DESIGN YOUR AUTO BOT for the cleaning the white/black board. It includes auto and semi auto system and other operation for cleaning purposes. That is user friendly and portable to the board.For designer the auto bot has to be designned and should placed over the board and also that must run over the electricity.For the cleanig the board material must be preferable to board and cleaner made of the flur/felt.The machine includes the water or liquid spray sysytem in its machine .if the board is of smooth nascent the there will be only dry cleaning sysytem operation authorised to the machine.
 
@@ -27,7 +25,7 @@ PROBLEM DEFINITION OF CONSTRAINTS
 
 DESIGN the sys such way that does not excced the wieght of 5-6 kg and atleast battery backup of 1hour.The minimum dimension of machine must be in within the givre units of 2-3.5 feet.speed of clean should be of 2-3 min and wieght of machine of 5-6 kg.The machine should be built in within cost of 4000-5000 Rs.The minimum working years of 2-3 years.
 
-PROBLEM DEFINITION OF SYSTEM
+PROBLEM DEFINITION OF THE FUNCTIONS
 
 DESIGN the sys such way that does not excced the wieght of 5-6 kg and atleast battery backup of 1hour.The minimum dimension of machine must be in within the givre units of 2-3.5 feet.speed of clean should be of 2-3 min and wieght of machine of 5-6 kg.The machine should be built in within cost of 4000-5000 Rs.The minimum working years of 2-3 years
 
