@@ -23,8 +23,10 @@ WORKING OF AUTOMATIC BLACKBOARD ERASER In the working of automatic blackboard Er
 7.BATTERY
 
 8.DETECTING OBJECTS
+![image](https://user-images.githubusercontent.com/120002167/208488517-69c9f83b-ce75-477b-b914-e45fe73316ae.png)
 
-![]("C:\Users\Lenovo\OneDrive\Documents\PL....docx")
+
+
 
 
 
