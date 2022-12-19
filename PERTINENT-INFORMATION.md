@@ -23,3 +23,8 @@ WORKING OF AUTOMATIC BLACKBOARD ERASER In the working of automatic blackboard Er
 7.BATTERY
 
 8.DETECTING OBJECTS
+
+"C:\Users\Lenovo\OneDrive\Documents\PL....docx"
+
+
+
