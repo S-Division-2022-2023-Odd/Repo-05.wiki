@@ -10,11 +10,30 @@ WORKING OF AUTOMATIC BLACKBOARD ERASER In the working of automatic blackboard Er
 
 
 
-1.. Blackboard                                                                                                                                                                            2. DC Motor                                                                                                                                                                                          3. Steel rod                                                                                                                                                                                 4. Duster Frame                                                                                                                                                              5. Switch                                                                                                                                                                                            6. Guide ways 
+1.. Blackboard 
+
+                                                                                                                                                                           2. DC Motor  
+
+                                                                                                                                                                                        3. Steel rod   
+
+                                                                                                                                                                              4. Duster Frame 
+
+                                                                                                                                                             5. Switch   
+
+                                                                                                                                                                                         6. Guide ways 
+
+
 7.SENSORS
+
+
 8.BEARINGS
+
+
 9.CHAINS
+
+
 10.BATTERY
+
 
 
 
