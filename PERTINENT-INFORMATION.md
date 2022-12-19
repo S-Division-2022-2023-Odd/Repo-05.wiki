@@ -8,35 +8,18 @@ WORKING OF AUTOMATIC BLACKBOARD ERASER In the working of automatic blackboard Er
 
 . PARTS USED IN AUTOMATIC BLACKBOARD DUSTER
 
+1.BARINGS
 
+2.CHAINS
 
-1.. Blackboard 
-                                                                                                                                                                       2. DC Motor  
-                                                                                                                                                                                      3. Steel rod   
-                                                                                                                                                                              4. Duster Frame 
-                                                                                                                                                             5. Switch   
-                                                                                                                                                                                         6. Guide ways 
+3.STEEL ROD
 
-7.SENSORS
+4.DUSTER MATERIAL
 
-8.BEARINGS
+5.WHEELS
 
-9.CHAINS
+6.SENSOR FOR MACHINE
 
-10.BATTERY
+7.BATTERY
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+8.DETECTING OBJECTS
