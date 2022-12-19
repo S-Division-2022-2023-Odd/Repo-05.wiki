@@ -1,18 +1,5 @@
 ## AUTOMATIC BLACK/WHITE BOARD CLEAENER
 
-The system is designed to save a lot of time and unnecessary effort needed in cleaning boards. It is designed to clean boards in a less than half the time required to clean the blackboard/whiteboard by a human. For this purpose we use dusters mounted on shafts which are inturn connected on a supporting frame.
+An automatic blackboard duster is a device that is generally used to clean board automatically with the help of duster. By the use of this automatic blackboard duster we can save time and energy.  It is a new technology that is generally used now a day. A device for automatically erasing a blackboard wherein a  duster  is  mounted  for  longitudinal  movement  on  the  blackboard  and  has  a  motor  mounted  thereon  that  is mechanically  interconnected  to  a  drive  assembly  for  producing  the  movement  of  the  duster  in  an  erasing operation.
 
-*Parts
-  Dusters
-  Motor
-  Shaft
-  Connecting rods
-  supporting Frame
-  Rollers
-  Horizontal Support Frame
-  Joints & Mounts
-  Screws & Bolts
-* Advantages
-  Easy Cleaning
-  No Manual Effort Needed
-  Fast Board Cleaning
+![image](https://user-images.githubusercontent.com/120002167/208469309-85bddd92-3f7a-44b9-863b-d240e9ecff65.png)
