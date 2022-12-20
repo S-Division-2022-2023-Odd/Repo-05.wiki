@@ -24,7 +24,7 @@ WORKING OF AUTOMATIC BLACKBOARD ERASER In the working of automatic blackboard Er
 
 8.DETECTING OBJECTS
   
-[e8bfa6f1-f0ea-4adf-9bfa-7685a252fdd6.docx](blob:https://web.whatsapp.com/e8bfa6f1-f0ea-4adf-9bfa-7685a252fdd6)
+![image](https://user-images.githubusercontent.com/120002167/208634785-0cc1263a-f08a-4760-921f-59609ee4b88e.png)
 
 
 
