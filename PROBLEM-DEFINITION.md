@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
@@ -21,13 +19,7 @@
 15 | in what way the machine would clean the board? | scrolls vertically/horizontally over the board |   |   | YES
 16 | how long will it take to manufacture the device | 4 months |   |   | YES
 
-<!--EndFragment-->
-</body>
-</html>
 
-<!--EndFragment-->
-</body>
-</html>
 
 
 PROBLEM DEFINITION OF OBJECTIVE
