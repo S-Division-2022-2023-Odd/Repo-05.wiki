@@ -1,4 +1,4 @@
-## AUTOMATIC BLACK/WHITE BOARD CLEANER
+## ## AUTOMATIC BLACK/WHITE BOARD CLEANER
 
 An automatic blackboard duster is a device that is generally used to clean board automatically with the help of duster. By the use of this automatic blackboard duster we can save time and energy.  It is a new technology that is generally used now a day. A device for automatically erasing a blackboard wherein a  duster  is  mounted  for  longitudinal  movement  on  the  blackboard  and  has  a  motor  mounted  thereon  that  is mechanically  interconnected  to  a  drive  assembly  for  producing  the  movement  of  the  duster  in  an  erasing operation.
 
@@ -29,7 +29,8 @@ WORKING OF AUTOMATIC BLACKBOARD ERASER In the working of automatic blackboard Er
   
 ![image](https://user-images.githubusercontent.com/120002167/208634785-0cc1263a-f08a-4760-921f-59609ee4b88e.png)
 
-
+## RACK AND PINION MECHANISM
+A rack and pinion is a type of linear actuator that comprises a circular gear(the pinion) engaging linear gear(the rack).Together, they convert rotational motion into linear motion. Rotating the pinion causes the rack to be driven in a line. Conversely ,moving the rack linearly will cause the pinion to rotate. Rack and pinions are used for lifting mechanism(vertical movement), positioning mechanisms, stoppers and to permit the synchronous rotation of several shafts in general industrial machinery. On the other hand, they are also used in steering systems to change the directions of cars.
 
 
 
