@@ -28,6 +28,18 @@ WORKING OF AUTOMATIC BLACKBOARD ERASER In the working of automatic blackboard Er
 8.DETECTING OBJECTS
   
 ![image](https://user-images.githubusercontent.com/120002167/208634785-0cc1263a-f08a-4760-921f-59609ee4b88e.png)
+ADVANTAGE OF AUTOMATIC BLACKBOARD ERASER                                                                                   1. Install automation in operations reduce time.                                                                                                            2. Easy and fast operation with maximum wiping area                                                                                                     3. High degree of accuracy.                                                                                                                                                     4. Problem of dust can be reduced.                                                                                                                                6. Simple in construction and operating.   
+ 
+**ADVANTAGES OF MACHINE**
+
+1. Install automation in operations reduce time. 
+2. Easy and fast operation with maximum wiping area 
+3. High degree of accuracy. 
+4. Problem of dust can be reduced. 
+5. Maintenance cost is less 
+6. Simple in construction and operating 
+7. FUTURE   SCOPE  This   Project  can  be  further  modified  into  a  gesture controlled eraser by using camera and DSP processors so as to identify the movement of the user’s hand and make the duster do  so.This  project  can  also  be  modified  to  clean  glass  as present  on high  buildings  which  is  a  very  risky  job  for  any human perform.
+
 
 ## RACK AND PINION MECHANISM
 A rack and pinion is a type of linear actuator that comprises a circular gear(the pinion) engaging linear gear(the rack).Together, they convert rotational motion into linear motion. Rotating the pinion causes the rack to be driven in a line. Conversely ,moving the rack linearly will cause the pinion to rotate. Rack and pinions are used for lifting mechanism(vertical movement), positioning mechanisms, stoppers and to permit the synchronous rotation of several shafts in general industrial machinery. On the other hand, they are also used in steering systems to change the directions of cars.
