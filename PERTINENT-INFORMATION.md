@@ -28,7 +28,7 @@ WORKING OF AUTOMATIC BLACKBOARD ERASER In the working of automatic blackboard Er
 8.DETECTING OBJECTS
   
 ![image](https://user-images.githubusercontent.com/120002167/208634785-0cc1263a-f08a-4760-921f-59609ee4b88e.png)
-ADVANTAGE OF AUTOMATIC BLACKBOARD ERASER                                                                                   1. Install automation in operations reduce time.                                                                                                            2. Easy and fast operation with maximum wiping area                                                                                                     3. High degree of accuracy.                                                                                                                                                     4. Problem of dust can be reduced.                                                                                                                                6. Simple in construction and operating.   
+ing.   
  
 **ADVANTAGES OF MACHINE**
 
