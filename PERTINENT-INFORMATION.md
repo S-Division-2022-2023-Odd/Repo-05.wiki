@@ -58,6 +58,8 @@ A rack and pinion is a type of linear actuator that comprises a circular gear(th
 
 ### LINKS TO REFER 
 https://youtu.be/nhOFrZIAmt8
+https://youtube.com/@laurascott899
+https://youtu.be/5kk9XJJbIEE
 
 
 
