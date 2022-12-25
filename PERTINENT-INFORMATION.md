@@ -44,6 +44,8 @@ ing.
 ## RACK AND PINION MECHANISM
 A rack and pinion is a type of linear actuator that comprises a circular gear(the pinion) engaging linear gear(the rack).Together, they convert rotational motion into linear motion. Rotating the pinion causes the rack to be driven in a line. Conversely ,moving the rack linearly will cause the pinion to rotate. Rack and pinions are used for lifting mechanism(vertical movement), positioning mechanisms, stoppers and to permit the synchronous rotation of several shafts in general industrial machinery. On the other hand, they are also used in steering systems to change the directions of cars.
 
+![image](https://user-images.githubusercontent.com/120002167/209457894-d476d2bf-6417-4fb9-9c7b-a087885a27e5.png)
+
 
 **REFERENCE MODELS**
 
