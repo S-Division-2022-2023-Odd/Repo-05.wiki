@@ -55,6 +55,15 @@ A rack and pinion is a type of linear actuator that comprises a circular gear(th
 
 ![image](https://user-images.githubusercontent.com/120002167/209439742-56460346-8073-47de-a469-9aecc6093cbe.png)
 
+****CONCLUSION****
+
+**Compared with manually wipe, smart wipe has a good effect and runs smooth with good reaction**
+**speed. The rate of rotation of the motor can be set in accordance with the requirements of the wiping speed to**
+**suit the requirements of different occasions.**
+**The smart eraser has a simple structure, easy to operate, easy to obtain raw materials, manufacturing**
+**equipment simple process. Its Control functions, and less susceptible to interference, high reliability, ease of**
+**use, can make products with high performance and low cost.**
+**The product is suitable for large, medium and small institutions, the promotion of certain significance**.
 
 ### LINKS TO REFER 
 https://youtu.be/nhOFrZIAmt8
