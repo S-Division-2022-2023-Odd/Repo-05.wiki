@@ -65,7 +65,7 @@ A rack and pinion is a type of linear actuator that comprises a circular gear(th
 **use, can make products with high performance and low cost.**
 **The product is suitable for large, medium and small institutions, the promotion of certain significance**.
 
-****### LINKS TO REFER ****
+**** LINKS TO REFER**** 
 
 https://youtu.be/nhOFrZIAmt8
 
