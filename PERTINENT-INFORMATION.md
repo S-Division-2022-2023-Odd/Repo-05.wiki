@@ -58,6 +58,10 @@ A rack and pinion is a type of linear actuator that comprises a circular gear(th
 
 ![image](https://user-images.githubusercontent.com/120002167/209439742-56460346-8073-47de-a469-9aecc6093cbe.png)
 
+ **Result and discussion**
+
+ It is observed  that the time of complete cleaning of the board using this system is average 5.975 sec. On the other hand while using the manual process the time of cleaning is about 25 sec which is about four times of the machine time. So proposed whiteboard cleaner takes less time than other previous models. It creates less noise than other motorized cleaners. Sufficient pressure has been induced during the operation due to the  attachment of brush to the side reels of whiteboard which helps to clean the board very effectively and efficiently. Change of brush is very easy and it does not affect any other parts while changing. This system is only applicable to whole board cleaning. Partial cleaning of the board is not possible through this system. Though there is some lagging in to start the motor, but averagely it is optimum
+
 ****CONCLUSION****
 
 **Compared with manually wipe, smart wipe has a good effect and runs smooth with good reaction**
