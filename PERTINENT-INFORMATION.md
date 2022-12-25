@@ -40,7 +40,8 @@ ing.
 6. Simple in construction and operating 
 7. FUTURE   SCOPE  This   Project  can  be  further  modified  into  a  gesture controlled eraser by using camera and DSP processors so as to identify the movement of the user’s hand and make the duster do  so.This  project  can  also  be  modified  to  clean  glass  as present  on high  buildings  which  is  a  very  risky  job  for  any human perform.
 
-**Working procedure** 
+**WORKING PROCESS** 
+
  Now, considering the system is in use and the teacher wants to rub the board. When the teacher switch on the supply, current is passed to the 18V adapter and then it passes through Arduino. This ARDUINO provides signal to the driver module at a specific time interval. To drive the motor a DRIVER MODULE (L293D) has been used. It receives the signal coming from the ARDUINO & change the polarity of the motor for which the direction of the motor changes. To sense the distance and time specified by ARDUINO, a sonar sensor is used, hence the motor rotates in both clock-wise & anti-clockwise direction. Due to the rotation of the shaft of the motor, the pinion connected to it also rotates which in turn the rack moves in translatory direction along the whiteboard.  A brush  holder is attached  to the end of the rack with a nut & bolt.  To clean the  white board smoothly a brush of better quality has been used which is attached to the brush holder. The brush moves from the upper portion to the lower portion of the board and get rubbed due to the friction between board surface and brush
 
 ## RACK AND PINION MECHANISM
