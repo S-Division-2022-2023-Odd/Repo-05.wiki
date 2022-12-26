@@ -33,6 +33,7 @@ Design a machine that does not exceed weight more than 6kgs .the minimum size of
 PROBLEM DEFINITION OF FUNCTIONS 
 
 Design a semi-automatic machine which can be used both on black and white board with the facility of spraying liquid .the cleaning will be horizontally. the main function is to clean the board neatly and quickly at once. after completing the cleaning there is a alarm/buzzer which notifies the user that cleaning is completed.
+
 PROBLEM DEFINITION 
 
 Design a white/black board cleaner bot tht is portable and user friendly.The device is semi-automatic and an external force is used to run it.For cleaning the board a microfiber cloth has been used.The machine should be adjustable so to fit on different boards.The approximate size of board is around 2-3.5 feet and weight is about 6kg .The cost of designing the machine is 5000rs. The maximum time this device will take to manufacture is around 4 months.The main function of this device is to start cleaning the board once turned on .Its so effective that it cleans the board at one swipe. It has a alarming feature that notifies when cleaning is complete
