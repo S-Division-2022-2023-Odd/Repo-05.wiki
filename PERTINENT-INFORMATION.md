@@ -45,7 +45,8 @@ ing.
 
  Now, considering the system is in use and the teacher wants to rub the board. When the teacher switch on the supply, current is passed to the 18V adapter and then it passes through Arduino. This ARDUINO provides signal to the driver module at a specific time interval. To drive the motor a DRIVER MODULE (L293D) has been used. It receives the signal coming from the ARDUINO & change the polarity of the motor for which the direction of the motor changes. To sense the distance and time specified by ARDUINO, a sonar sensor is used, hence the motor rotates in both clock-wise & anti-clockwise direction. Due to the rotation of the shaft of the motor, the pinion connected to it also rotates which in turn the rack moves in translatory direction along the whiteboard.  A brush  holder is attached  to the end of the rack with a nut & bolt.  To clean the  white board smoothly a brush of better quality has been used which is attached to the brush holder. The brush moves from the upper portion to the lower portion of the board and get rubbed due to the friction between board surface and brush
 
-#RACK AND PINION MECHANISM
+# RACK AND PINION MECHANISM
+
 A rack and pinion is a type of linear actuator that comprises a circular gear(the pinion) engaging linear gear(the rack).Together, they convert rotational motion into linear motion. Rotating the pinion causes the rack to be driven in a line. Conversely ,moving the rack linearly will cause the pinion to rotate. Rack and pinions are used for lifting mechanism(vertical movement), positioning mechanisms, stoppers and to permit the synchronous rotation of several shafts in general industrial machinery. On the other hand, they are also used in steering systems to change the directions of cars.
 
 ![image](https://user-images.githubusercontent.com/120002167/209457894-d476d2bf-6417-4fb9-9c7b-a087885a27e5.png)
