@@ -4,7 +4,7 @@
 -- | -- | -- | -- | -- | --
 1 | what is the cost of white board cleaning bot? | 4000-5000 Rs. |   |   | YES
 2 | what is the minimum time needed to clean the board? | 2-3  minutes. |   |   | YES
-3 | How does it reduce labour work | since its semi-automatic reduces the labour work. | YES |   |  
+3 | How does it reduce labour work | since its semi-automatic it reduces the labour work. | YES |   |  
 4 | how will the device operate ? | By a single press on button | YES |   |  
 5 | how effectively does it work ? | its a one swipe cleaning |   | YES |  
 6 | what is the weight of the machine ? | approx 5-6 kg. |   |   | YES
