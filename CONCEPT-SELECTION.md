@@ -66,3 +66,8 @@ DESIGN NO | OBJECTIVES | SCORE ALLOTED | JUSTIFICATION FOR THE SCORE
 <!--EndFragment-->
 </body>
 </html>
+
+# SELECTED DESIGN
+![image](https://user-images.githubusercontent.com/120002167/209634356-038ff5c4-40f8-49b1-a757-a7c2e282c972.png)
+
+
