@@ -34,3 +34,35 @@ Total |   | 22 | -5 | 0 | -12
 <!--EndFragment-->
 </body>
 </html>
+
+# 3.JUSTIFICATION
+<html>
+<body>
+<!--StartFragment-->
+
+DESIGN NO | OBJECTIVES | SCORE ALLOTED | JUSTIFICATION FOR THE SCORE
+-- | -- | -- | --
+1 | SAFETY | + | It is safer than the Datum
+  | EASE OF USE | + | It is easy to use than datum
+  | PORTABILITY | + | It is more portable
+  | USE OF STANDARD PARTS | 0 | The bot did not contain much of standard parts as datum
+  | COST | - | It is more costlier than datum
+2 | SAFETY | Datum | As reference
+  | EASE OF USE | Datum | As reference
+  | PORTABILITY | Datum | As reference
+  | USE OF STARNDARD PARTS | Datum | As reference
+  | COST | Datum | As reference
+3 | SAFETY | ++ | It is most safest than the datum
+  | EASE OF USE | + | It is easy to use than datum
+  | PORTABILITY | - | It is less portable
+  | USE OF STANDARD PARTS | ++ | The bot contain more standard parts
+  | COST | + | It is less costlier than datum
+4 | SAFETY | + | It is safer than the datum
+  | EASE OF USE | -- | It is not easy to use as much of datum
+  | PORTABILITY | + | It is more portable
+  | USE OF STANDARD PARTS | + | It has more standard parts than datum
+  | COST | ++ | It is most costlier than datum
+
+<!--EndFragment-->
+</body>
+</html>
