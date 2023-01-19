@@ -14,7 +14,8 @@
 
 **BILL OF MATERIALS**
 
-![image](https://user-images.githubusercontent.com/120045714/213476029-eb562808-9f7e-45d8-bd9c-d7785dc9077b.png)
+![image](https://user-images.githubusercontent.com/120045714/213476592-a760db1a-ce94-43de-ae9a-6cfb360f9700.png)
+
 
 
 
