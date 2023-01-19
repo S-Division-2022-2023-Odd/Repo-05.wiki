@@ -20,6 +20,8 @@
 # Circuit Diagram
 ![Screenshot (13)](https://user-images.githubusercontent.com/120002167/213491721-d486b653-4629-417c-acb2-6d00bcdaab21.png)
 #  Bill Of Material
+![image](https://user-images.githubusercontent.com/120045714/213519323-861efbe8-941e-4393-9c1f-a79b3330cbfd.png)
+
 
 
 # 4.CLEANING UNIT
