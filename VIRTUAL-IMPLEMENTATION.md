@@ -33,7 +33,11 @@
 ![image](https://user-images.githubusercontent.com/120045714/213515628-ba054f23-9c06-4b5e-8762-5bcc6227fdfd.png)
 
 
-
+# ASSEMBLY CONCEPTION
+# Flow Chart
+![DD (2)](https://user-images.githubusercontent.com/120002167/213538027-c65e4ab3-266b-401f-af7d-ebddb232ae6d.png)
+# Circuit Diagram
+![Screenshot (35)](https://user-images.githubusercontent.com/120002167/213538236-b81a4994-bf10-4478-a2fb-50e3463a9256.png)
 
 
 
