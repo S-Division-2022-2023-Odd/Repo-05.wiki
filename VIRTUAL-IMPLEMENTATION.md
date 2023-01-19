@@ -2,6 +2,7 @@
 
 **FLOW CHART**
 
-![image](https://user-images.githubusercontent.com/120045714/213462232-587f0d39-1b84-4f51-be90-ab7159427415.png)
+![image](https://user-images.githubusercontent.com/120045714/213462416-92bc2d1d-7f19-45be-8936-35da1cbe0bc4.png)
+
 
 
