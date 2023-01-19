@@ -17,6 +17,12 @@
 **FLOW CHART**
 
 
+**BILL OF MATERIALS**
+
+![image](https://user-images.githubusercontent.com/120045714/213491150-74066f7f-2703-4f3b-be49-6327d3f60e4a.png)
+
+
+
 
 **BILL OF MATERIALS**
 
