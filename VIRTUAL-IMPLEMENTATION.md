@@ -40,6 +40,8 @@
 ![Screenshot (35)](https://user-images.githubusercontent.com/120002167/213538236-b81a4994-bf10-4478-a2fb-50e3463a9256.png)
 # BILL OF MATERIALS
 ![image](https://user-images.githubusercontent.com/120045714/213610437-4e3b19b6-2b06-4a28-b956-53c1fd6e9ae6.png)
+![image](https://user-images.githubusercontent.com/120045714/213610590-b1314e37-6881-400b-91c8-25b3d1e82f38.png)
+
 
 
 
