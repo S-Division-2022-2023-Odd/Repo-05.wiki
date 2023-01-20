@@ -18,7 +18,8 @@
 # Flow Chart
 ![image](https://user-images.githubusercontent.com/120045714/213618816-39377396-b195-48e3-95cf-d3ecd02a66a4.png)
 # Circuit Diagram
-![Screenshot (13)](https://user-images.githubusercontent.com/120002167/213491721-d486b653-4629-417c-acb2-6d00bcdaab21.png)
+![Screenshot_20230120_103015](https://user-images.githubusercontent.com/120082307/213760021-88387f05-2164-4cff-a291-a53ff57cf986.png)
+
 #  Bill Of Material
 ![image](https://user-images.githubusercontent.com/120045714/213519323-861efbe8-941e-4393-9c1f-a79b3330cbfd.png)
 
