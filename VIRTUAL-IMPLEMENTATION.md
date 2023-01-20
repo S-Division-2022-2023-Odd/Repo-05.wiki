@@ -1,4 +1,4 @@
-# 1.INITIATNG UNIT
+# 1.INITIATING UNIT
 # Flow Chart
 ![image](https://user-images.githubusercontent.com/120045714/213617451-b48de5d5-6f7a-4fb3-8e67-ed08dc32af9f.png)
 # Circuit Diagram
