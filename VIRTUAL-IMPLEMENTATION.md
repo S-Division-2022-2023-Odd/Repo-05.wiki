@@ -24,11 +24,9 @@
 #  Bill Of Material
 ![image](https://user-images.githubusercontent.com/120045714/213519323-861efbe8-941e-4393-9c1f-a79b3330cbfd.png)
 
-
-
 # 4.CLEANING UNIT
 # Flow Chart
-![Screenshot (23)](https://user-images.githubusercontent.com/120002167/213493107-f88956e4-9981-40d3-8d4f-b2266def6489.png)
+![Screenshot (48)](https://user-images.githubusercontent.com/120002167/213766865-8fd011c8-c319-44c8-a9d9-b526aecfa7fc.png)
 # Circuit Diagram
 ![Screenshot (37)](https://user-images.githubusercontent.com/120002167/213752716-76b46345-d613-4ade-9e01-c19530a6b8c6.png)
 # BILL OF MATERIALS
