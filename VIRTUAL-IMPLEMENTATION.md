@@ -8,8 +8,9 @@
 
 # 2.INDICATION UNIT
 # Flow Chart
-![image](https://user-images.githubusercontent.com/120082307/213753457-c592f018-5187-4038-8014-b0620004aed8.png)
-
+![image](https://user-images.githubusercontent.com/120045714/213740735-13e4ae99-e506-47a7-a353-4aff2f30bfa1.png)
+# Circuit Diagram
+![Screenshot (10)](https://user-images.githubusercontent.com/120002167/213490724-e705ca23-9a0d-4b45-9636-cc56a1c0da72.png)
 # Bill Of Materials
 ![image](https://user-images.githubusercontent.com/120045714/213476592-a760db1a-ce94-43de-ae9a-6cfb360f9700.png)
 
@@ -24,15 +25,19 @@
 
 
 # 4.CLEANING UNIT
+![Screenshot (39)](https://user-images.githubusercontent.com/120002167/213754546-79a2534b-25d7-40e4-a122-26ca1018b5bd.png)
+![Screenshot (40)](https://user-images.githubusercontent.com/120002167/213754597-df832f09-a01f-4212-a9a1-c8a357d7c3cd.png)
+
 # Flow Chart
 ![Screenshot (23)](https://user-images.githubusercontent.com/120002167/213493107-f88956e4-9981-40d3-8d4f-b2266def6489.png)
 # Circuit Diagram
-![Screenshot (14)](https://user-images.githubusercontent.com/120002167/213492720-5df9dea1-d659-4ce5-8592-4dd0d1c20735.png)
+![Screenshot (37)](https://user-images.githubusercontent.com/120002167/213752716-76b46345-d613-4ade-9e01-c19530a6b8c6.png)
 # BILL OF MATERIALS
 ![image](https://user-images.githubusercontent.com/120045714/213515628-ba054f23-9c06-4b5e-8762-5bcc6227fdfd.png)
 
 
 # ASSEMBLY CONCEPTION
+
 # Flow Chart
 ![DD (2)](https://user-images.githubusercontent.com/120002167/213538027-c65e4ab3-266b-401f-af7d-ebddb232ae6d.png)
 # Circuit Diagram
