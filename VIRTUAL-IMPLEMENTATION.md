@@ -16,7 +16,7 @@
 
 # 3.SENSING UNIT
 # Flow Chart
-![Screenshot (25)](https://user-images.githubusercontent.com/120002167/213491181-cef0887c-0f9e-4000-a556-7e73c3aa23aa.png)
+![image](https://user-images.githubusercontent.com/120045714/213618816-39377396-b195-48e3-95cf-d3ecd02a66a4.png)
 # Circuit Diagram
 ![Screenshot (13)](https://user-images.githubusercontent.com/120002167/213491721-d486b653-4629-417c-acb2-6d00bcdaab21.png)
 #  Bill Of Material
