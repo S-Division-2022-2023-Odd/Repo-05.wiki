@@ -38,6 +38,9 @@
 ![DD (2)](https://user-images.githubusercontent.com/120002167/213538027-c65e4ab3-266b-401f-af7d-ebddb232ae6d.png)
 # Circuit Diagram
 ![Screenshot (35)](https://user-images.githubusercontent.com/120002167/213538236-b81a4994-bf10-4478-a2fb-50e3463a9256.png)
+# BILL OF MATERIALS
+![image](https://user-images.githubusercontent.com/120045714/213610437-4e3b19b6-2b06-4a28-b956-53c1fd6e9ae6.png)
+
 
 
 
