@@ -1,6 +1,6 @@
 # 1.INITIATNG UNIT
 # Flow Chart
-![Screenshot (21)](https://user-images.githubusercontent.com/120002167/213489761-0050a21c-3f93-4385-90b2-3bc53d697b4b.png)
+![image](https://user-images.githubusercontent.com/120045714/213617451-b48de5d5-6f7a-4fb3-8e67-ed08dc32af9f.png)
 # Circuit Diagram
 ![Screenshot (9)](https://user-images.githubusercontent.com/120002167/213489896-6db7756f-8d2f-4109-8010-3bbf13ab02b4.png)
 # Bill Of Materials
