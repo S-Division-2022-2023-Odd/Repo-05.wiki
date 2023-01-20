@@ -27,8 +27,6 @@
 
 
 # 4.CLEANING UNIT
-![Screenshot (39) (1)](https://user-images.githubusercontent.com/120002167/213756252-a9482e50-e174-4f8e-8609-2430eae5c848.png)
-![Screenshot (40) (1)](https://user-images.githubusercontent.com/120002167/213756654-e19221d8-99e3-43ae-802b-50ae7d03d445.png)
 # Flow Chart
 ![Screenshot (23)](https://user-images.githubusercontent.com/120002167/213493107-f88956e4-9981-40d3-8d4f-b2266def6489.png)
 # Circuit Diagram
