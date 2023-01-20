@@ -8,9 +8,9 @@
 
 # 2.INDICATION UNIT
 # Flow Chart
-![image](https://user-images.githubusercontent.com/120045714/213740735-13e4ae99-e506-47a7-a353-4aff2f30bfa1.png)
-# Circuit Diagram
 ![Screenshot (10)](https://user-images.githubusercontent.com/120002167/213490724-e705ca23-9a0d-4b45-9636-cc56a1c0da72.png)
+![image](https://user-images.githubusercontent.com/120082307/213753457-c592f018-5187-4038-8014-b0620004aed8.png)
+
 # Bill Of Materials
 ![image](https://user-images.githubusercontent.com/120045714/213476592-a760db1a-ce94-43de-ae9a-6cfb360f9700.png)
 
