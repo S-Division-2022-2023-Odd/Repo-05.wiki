@@ -57,7 +57,9 @@
 ![Screenshot (45)](https://user-images.githubusercontent.com/120002167/213763884-67224faa-9138-46b5-b107-d2148a4dafc6.png)
 ![Screenshot (46)](https://user-images.githubusercontent.com/120002167/213763921-c914fe93-8d47-445c-b061-670344b78abf.png)
 
-
+# Motor and Adapter sizing
+![image](https://user-images.githubusercontent.com/120002167/214090473-fdb48eef-665a-4095-a6fc-864ffd0dfecd.png)
+![image](https://user-images.githubusercontent.com/120002167/214090670-3fa41f03-d628-454a-9e94-2759c4bcdb97.png)
 
 
 
