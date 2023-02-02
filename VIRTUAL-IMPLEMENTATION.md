@@ -30,7 +30,8 @@
 # Circuit Diagram
 ![Screenshot (37)](https://user-images.githubusercontent.com/120002167/213752716-76b46345-d613-4ade-9e01-c19530a6b8c6.png)
 # BILL OF MATERIALS
-![image](https://user-images.githubusercontent.com/120045714/213515628-ba054f23-9c06-4b5e-8762-5bcc6227fdfd.png)
+![image](https://user-images.githubusercontent.com/120045714/216331785-7650dd1a-3c41-4c1d-96ba-2369a0ced546.png)
+
 
 
 # ASSEMBLY CONCEPTION
