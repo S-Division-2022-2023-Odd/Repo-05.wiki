@@ -4,7 +4,7 @@
 # Circuit Diagram
 ![Screenshot (9)](https://user-images.githubusercontent.com/120002167/213489896-6db7756f-8d2f-4109-8010-3bbf13ab02b4.png)
 # Bill Of Materials
-![image](https://user-images.githubusercontent.com/120045714/213487944-e6e3f2ea-d6a5-4e88-a732-9d0859b9d09d.png)
+![image](https://user-images.githubusercontent.com/120045714/216333768-229c7267-e7b2-4119-be09-6813cb55b0c3.png)
 
 # 2.INDICATION UNIT
 # Flow Chart
