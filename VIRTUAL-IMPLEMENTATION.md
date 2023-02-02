@@ -24,7 +24,8 @@
 ![Screenshot_20230120_103015](https://user-images.githubusercontent.com/120082307/213760021-88387f05-2164-4cff-a291-a53ff57cf986.png)
 
 #  Bill Of Material
-![image](https://user-images.githubusercontent.com/120045714/213519323-861efbe8-941e-4393-9c1f-a79b3330cbfd.png)
+![image](https://user-images.githubusercontent.com/120045714/216334966-70b75f86-3827-4053-8b71-ba44c43214da.png)
+
 
 # 4.CLEANING UNIT
 # Flow Chart
