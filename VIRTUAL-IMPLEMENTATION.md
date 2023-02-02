@@ -4,7 +4,8 @@
 # Circuit Diagram
 ![Screenshot (9)](https://user-images.githubusercontent.com/120002167/213489896-6db7756f-8d2f-4109-8010-3bbf13ab02b4.png)
 # Bill Of Materials
-![image](https://user-images.githubusercontent.com/120045714/216334131-bb8e4e35-8699-4da8-ab5b-a85cdda75fd7.png)
+![image](https://user-images.githubusercontent.com/120045714/216334450-10bbd58a-cbe0-4da5-a24d-559fac938285.png)
+
 
 
 # 2.INDICATION UNIT
