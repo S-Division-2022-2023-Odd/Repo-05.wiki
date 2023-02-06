@@ -61,6 +61,8 @@
 # ASSEMBLED UNIT
 ![Screenshot (45)](https://user-images.githubusercontent.com/120002167/213763884-67224faa-9138-46b5-b107-d2148a4dafc6.png)
 ![Screenshot (46)](https://user-images.githubusercontent.com/120002167/213763921-c914fe93-8d47-445c-b061-670344b78abf.png)
+![rackandpınıon-gear-drive](https://user-images.githubusercontent.com/120002167/217038053-a080081d-3dd4-49e3-bf7f-467c47d962a3.png)
+
 
 # Motor and Adapter sizing
 ![image](https://user-images.githubusercontent.com/120002167/214090473-fdb48eef-665a-4095-a6fc-864ffd0dfecd.png)
