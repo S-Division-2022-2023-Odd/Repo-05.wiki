@@ -51,18 +51,18 @@
 # 3D Design
 # CLEANING UNIT
 ![Screenshot (40) (1)](https://user-images.githubusercontent.com/120002167/213759585-72b362d2-b9e6-44a2-aab1-1f7386a796e1.png)
-# Linear actuator
-![Screenshot (41)](https://user-images.githubusercontent.com/120002167/213760041-c11ffe10-88e3-4b56-abb9-97201bfc7357.png)
 # SENSING UNITS
 ![Screenshot (44)](https://user-images.githubusercontent.com/120002167/213762619-0dbdd4a8-e399-41c0-8adf-b098f3a5673d.png)
 ![Screenshot (33)](https://user-images.githubusercontent.com/120002167/213760311-f0cd1b82-1fd6-4896-8471-1d6d8c64440e.png)
 # INDICATION UNIT
 ![Screenshot (43)](https://user-images.githubusercontent.com/120002167/213761107-68b5fb59-f552-4d90-8406-50c1aedbbb1e.png)
-# ASSEMBLED UNIT
-![Screenshot (45)](https://user-images.githubusercontent.com/120002167/213763884-67224faa-9138-46b5-b107-d2148a4dafc6.png)
-![Screenshot (46)](https://user-images.githubusercontent.com/120002167/213763921-c914fe93-8d47-445c-b061-670344b78abf.png)
-![rackandpınıon-gear-drive](https://user-images.githubusercontent.com/120002167/217038053-a080081d-3dd4-49e3-bf7f-467c47d962a3.png)
+# Crank
+![Screenshot (51)](https://user-images.githubusercontent.com/120002167/218118633-14907e71-2c52-49fe-937b-82abbeaca412.png)
+# Coupler
+![Screenshot (53)](https://user-images.githubusercontent.com/120002167/218118913-0f064441-8e5f-429e-b6a6-23b6dd830c74.png)
 
+# ASSEMBLED UNIT
+![Screenshot (50)](https://user-images.githubusercontent.com/120002167/218119295-6a902cf1-062d-4a7d-9b40-b610f0c681b3.png)
 
 # Motor and Adapter sizing
 ![image](https://user-images.githubusercontent.com/120002167/214090473-fdb48eef-665a-4095-a6fc-864ffd0dfecd.png)
