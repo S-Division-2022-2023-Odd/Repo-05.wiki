@@ -2,7 +2,7 @@
 # Flow Chart
 ![image](https://user-images.githubusercontent.com/120045714/213617451-b48de5d5-6f7a-4fb3-8e67-ed08dc32af9f.png)
 # Circuit Diagram
-![Screenshot (9)](https://user-images.githubusercontent.com/120002167/213489896-6db7756f-8d2f-4109-8010-3bbf13ab02b4.png)
+![Screenshot (62)](https://user-images.githubusercontent.com/120002167/219376446-ef8d0ab7-e102-4bdf-8482-b07c773cd406.png)
 # Bill Of Materials
 ![image](https://user-images.githubusercontent.com/120045714/216334450-10bbd58a-cbe0-4da5-a24d-559fac938285.png)
 
@@ -12,7 +12,7 @@
 # Flow Chart
 ![image](https://user-images.githubusercontent.com/120045714/213740735-13e4ae99-e506-47a7-a353-4aff2f30bfa1.png)
 # Circuit Diagram
-![Screenshot_20230120_100543](https://user-images.githubusercontent.com/120082307/213760465-26491e55-12e5-4a75-b9fe-81253599c7a8.png)
+![Screenshot (65)](https://user-images.githubusercontent.com/120002167/219376923-1d685901-26d1-4a2d-a855-89ca74056341.png)
 
 # Bill Of Materials
 ![image](https://user-images.githubusercontent.com/120045714/213476592-a760db1a-ce94-43de-ae9a-6cfb360f9700.png)
@@ -21,7 +21,7 @@
 # Flow Chart
 ![image](https://user-images.githubusercontent.com/120045714/213618816-39377396-b195-48e3-95cf-d3ecd02a66a4.png)
 # Circuit Diagram
-![Screenshot_20230120_103015](https://user-images.githubusercontent.com/120082307/213760021-88387f05-2164-4cff-a291-a53ff57cf986.png)
+![Screenshot (63)](https://user-images.githubusercontent.com/120002167/219376673-aba9e492-3466-454a-9d66-b97ffdf3e9cf.png)
 
 #  Bill Of Material
 ![image](https://user-images.githubusercontent.com/120045714/216334966-70b75f86-3827-4053-8b71-ba44c43214da.png)
@@ -31,7 +31,7 @@
 # Flow Chart
 ![Screenshot (48)](https://user-images.githubusercontent.com/120002167/213766865-8fd011c8-c319-44c8-a9d9-b526aecfa7fc.png)
 # Circuit Diagram
-![Screenshot (37)](https://user-images.githubusercontent.com/120002167/213752716-76b46345-d613-4ade-9e01-c19530a6b8c6.png)
+![Screenshot (64)](https://user-images.githubusercontent.com/120002167/219376776-3153de4c-6d80-4fa7-8095-9a32937773b3.png)
 # BILL OF MATERIALS
 ![image](https://user-images.githubusercontent.com/120045714/216331785-7650dd1a-3c41-4c1d-96ba-2369a0ced546.png)
 
