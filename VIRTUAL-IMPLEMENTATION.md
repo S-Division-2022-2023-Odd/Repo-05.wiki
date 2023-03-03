@@ -23,6 +23,7 @@
 # Circuit Diagram
 ![Screenshot (63)](https://user-images.githubusercontent.com/120002167/219376673-aba9e492-3466-454a-9d66-b97ffdf3e9cf.png)
 
+
 #  Bill Of Material
 ![image](https://user-images.githubusercontent.com/120045714/216334966-70b75f86-3827-4053-8b71-ba44c43214da.png)
 
@@ -53,6 +54,8 @@
 ![Screenshot (40) (1)](https://user-images.githubusercontent.com/120002167/213759585-72b362d2-b9e6-44a2-aab1-1f7386a796e1.png)
 # SENSING UNITS
 ![Screenshot (33)](https://user-images.githubusercontent.com/120002167/213760311-f0cd1b82-1fd6-4896-8471-1d6d8c64440e.png)
+![image](https://user-images.githubusercontent.com/120124313/222733871-f01a2d98-1312-4b61-9024-6f7fa40feafa.png)
+
 # INDICATION UNIT
 ![Screenshot (43)](https://user-images.githubusercontent.com/120002167/213761107-68b5fb59-f552-4d90-8406-50c1aedbbb1e.png)
 # Crank
