@@ -21,7 +21,7 @@
 # Flow Chart
 ![image](https://user-images.githubusercontent.com/120045714/213618816-39377396-b195-48e3-95cf-d3ecd02a66a4.png)
 # Circuit Diagram
-![Screenshot (63)](https://user-images.githubusercontent.com/120002167/219376673-aba9e492-3466-454a-9d66-b97ffdf3e9cf.png)
+![Screenshot 2023-03-07 141222](https://user-images.githubusercontent.com/120082307/223369746-91cc3172-f933-413e-9c40-3ae42d29dcdd.png)
 
 
 #  Bill Of Material
@@ -43,7 +43,8 @@
 # Flow Chart
 ![DD (2)](https://user-images.githubusercontent.com/120002167/213538027-c65e4ab3-266b-401f-af7d-ebddb232ae6d.png)
 # Circuit Diagram
-![Screenshot (67)](https://user-images.githubusercontent.com/120002167/219377997-6e8af5eb-9812-49b2-a5f8-ab2334af49e1.png)
+![Screenshot 2023-03-07 140716](https://user-images.githubusercontent.com/120082307/223372324-3e3b46f7-68a2-48b3-910b-68cb612acea0.png)
+
 # Bill Of Materials
 ![image](https://user-images.githubusercontent.com/120045714/216332899-1fd78035-c8c0-427d-b291-67310299d3a5.png)
 ![image](https://user-images.githubusercontent.com/120045714/213614284-f6837d5c-30e6-4fe6-ab2e-3a2fa589c99c.png)
@@ -69,4 +70,5 @@
 # Motor and Adapter sizing
 ![Screenshot (69)](https://user-images.githubusercontent.com/120002167/219385706-3ce93677-9956-4ff3-ade0-74e2bdaa2694.png)
 ![Screenshot (68)](https://user-images.githubusercontent.com/120002167/219383670-d53ccb9d-f37d-409d-a6d8-253346b549f6.png)
+
 
