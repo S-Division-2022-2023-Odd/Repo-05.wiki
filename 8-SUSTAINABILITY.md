@@ -1,6 +1,5 @@
  ### ALTERNATIVES FOR ACRYLIC SHEET
-Acrylic sheet has more emboided energy(117 MJ/Kg ) than the foam sheet (85 MJ/Kg ).So instead of using acrylic sheet,
-we can use foam sheet.
+Acrylic sheet has more emboided energy(117 MJ/Kg ) than the Polycarbonate sheet (100 MJ/Kg ) and recycled acrylic sheet(110 MJ/Kg).So instead of using acrylic sheet, we can use polycarbonate sheet or recycled acrylic sheet.
 ### ALTERNATIVES FOR ALUMINIUM ROD
 Aluminium rod has more emboided energy (191 MJ/Kg ) than the nylon rod (148 MJ/kg ). So instead of using aluminium rod,
 we can prefer nylon rod.
