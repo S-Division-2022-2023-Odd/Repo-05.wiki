@@ -10,3 +10,4 @@ therfore plastic rod is preferable.
 L Clamp made of mild steel which is having 153 MJ/Kg emboided energy .Here we can use plywood which is having
 42 MJ/Kg emboided energy.
 ### ALTERNATIVES OF ALUMINIUM C CHANNEL
+Aluminium C channels has embodied energy 200MJ/kg. We can use tin C channels with unit embodied energy of 155MJ/kg or Steel C channel with 35MJ/kg.
