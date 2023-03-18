@@ -45,11 +45,13 @@ WORKING OF AUTOMATIC BLACKBOARD ERASER In the working of automatic blackboard Er
 
  Now, considering the system is in use and the teacher wants to rub the board. When the teacher switch on the supply, current is passed to the 18V adapter and then it passes through Arduino. This ARDUINO provides signal to the driver module at a specific time interval. To drive the motor a DRIVER MODULE (L293D) has been used. It receives the signal coming from the ARDUINO & change the polarity of the motor for which the direction of the motor changes. To sense the distance and time specified by ARDUINO, a sonar sensor is used, hence the motor rotates in both clock-wise & anti-clockwise direction. Due to the rotation of the shaft of the motor, the pinion connected to it also rotates which in turn the rack moves in translatory direction along the whiteboard.  A brush  holder is attached  to the end of the rack with a nut & bolt.  To clean the  white board smoothly a brush of better quality has been used which is attached to the brush holder. The brush moves from the upper portion to the lower portion of the board and get rubbed due to the friction between board surface and brush
 
-# RACK AND PINION MECHANISM
+# SLIDER CRANK MECHANISM
 
-A rack and pinion is a type of linear actuator that comprises a circular gear(the pinion) engaging linear gear(the rack).Together, they convert rotational motion into linear motion. Rotating the pinion causes the rack to be driven in a line. Conversely ,moving the rack linearly will cause the pinion to rotate. Rack and pinions are used for lifting mechanism(vertical movement), positioning mechanisms, stoppers and to permit the synchronous rotation of several shafts in general industrial machinery. On the other hand, they are also used in steering systems to change the directions of cars.
+The slider crank mechanism is a typical mechanical linkage that changes rotational motion into linear motion or the other way around. It is widely used in various applications, including internal combustion engines, pumps and compressors, presses, robotics, toy cars, and human-powered vehicles. 
+The slider-crank mechanism consists of three main components: a crank, a connecting rod, and a slider. The crank is a rotating shaft driven by a motor or other power source. The connecting rod is a linear link that connects the crank to the slider. The slider is a sliding element that moves back and forth along a straight line. As the crank rotates, it drives the connecting rod and slider through a series of pivot points, causing the slider to move back and forth. The speed and distance of the slider's movement can be controlled by adjusting the connecting rod's length, the crank's speed, or the pivot points' position.
 
-![image](https://user-images.githubusercontent.com/120002167/209457894-d476d2bf-6417-4fb9-9c7b-a087885a27e5.png)
+![mechanism](https://user-images.githubusercontent.com/120082307/226110868-7f2340a1-6014-4bb7-ab9d-2d43cd636fe5.gif)
+
 
 
 # REFERENCE MODELS
